@@ -1,0 +1,6 @@
+{
+  "name": "Timetable Studio",
+  "description": "Professional academic and institutional timetable planner with conflict-free scheduling, 10 styled presets, and persistent project snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
