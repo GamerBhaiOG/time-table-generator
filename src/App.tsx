@@ -9,9 +9,10 @@ import Wizard from './components/Wizard';
 import Dashboard from './components/Dashboard';
 import ProjectsDrawer from './components/ProjectsDrawer';
 import ImageImportModal from './components/ImageImportModal';
+import SettingsModal from './components/SettingsModal';
 import { PWAInstallButton } from './components/PWAInstallButton';
 import { OfflineIndicator } from './components/OfflineIndicator';
-import { FolderKanban, Moon, Sun, RotateCcw } from 'lucide-react';
+import { FolderKanban, Moon, Sun, RotateCcw, Settings } from 'lucide-react';
 
 export default function App() {
   const {
@@ -25,6 +26,7 @@ export default function App() {
 
   const [isProjectsOpen, setIsProjectsOpen] = useState(false);
   const [isImageImportOpen, setIsImageImportOpen] = useState(false);
+  const [isSettingsOpen, setIsSettingsOpen] = useState(false);
   const [requestedDiv, setRequestedDiv] = useState<{ id: string; nonce: number } | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
 
@@ -88,6 +90,16 @@ export default function App() {
             aria-label={uiTheme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
           >
             {uiTheme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setIsSettingsOpen(true)}
+            className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+            title="Settings"
+            aria-label="Settings"
+          >
+            <Settings size={17} />
           </button>
 
           <button
@@ -167,6 +179,7 @@ export default function App() {
       </main>
 
       <ProjectsDrawer isOpen={isProjectsOpen} onClose={() => setIsProjectsOpen(false)} />
+      <SettingsModal isOpen={isSettingsOpen} onClose={() => setIsSettingsOpen(false)} />
       <ImageImportModal
         isOpen={isImageImportOpen}
         onClose={() => setIsImageImportOpen(false)}

@@ -24,6 +24,7 @@ interface SnapshotRecord {
 
 const DATA_DIR = path.resolve(process.cwd(), "data");
 const SNAPSHOTS_FILE = path.resolve(DATA_DIR, "snapshots.json");
+const SETTINGS_FILE = path.resolve(DATA_DIR, "settings.json");
 const SAFE_ID_REGEX = /^[a-zA-Z0-9_-]{1,64}$/;
 const MAX_SNAPSHOTS = 100;
 const ALLOWED_IMAGE_MIME_TYPES = new Set(["image/png", "image/jpeg", "image/webp", "image/gif"]);
@@ -59,6 +60,59 @@ async function writeSnapshots(snapshots: SnapshotRecord[]): Promise<void> {
   const tempPath = assertSafeDataPath(path.join(DATA_DIR, `snapshots.${Date.now()}.tmp.json`));
   await fs.writeFile(tempPath, JSON.stringify(snapshots, null, 2), "utf-8");
   await fs.rename(tempPath, filePath);
+}
+
+interface AppSettingsRecord {
+  geminiApiKey?: string;
+}
+
+async function readSettings(): Promise<AppSettingsRecord> {
+  const filePath = assertSafeDataPath(SETTINGS_FILE);
+  try {
+    await fs.mkdir(DATA_DIR, { recursive: true });
+    const raw = await fs.readFile(filePath, "utf-8");
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" && !Array.isArray(parsed)
+      ? (parsed as AppSettingsRecord)
+      : {};
+  } catch (err: unknown) {
+    if ((err as NodeJS.ErrnoException)?.code === "ENOENT") {
+      return {};
+    }
+    console.error("Failed to read settings:", err);
+    return {};
+  }
+}
+
+async function writeSettings(settings: AppSettingsRecord): Promise<void> {
+  await fs.mkdir(DATA_DIR, { recursive: true });
+  const filePath = assertSafeDataPath(SETTINGS_FILE);
+  const tempPath = assertSafeDataPath(path.join(DATA_DIR, `settings.${Date.now()}.tmp.json`));
+  await fs.writeFile(tempPath, JSON.stringify(settings, null, 2), "utf-8");
+  await fs.rename(tempPath, filePath);
+}
+
+function maskApiKey(key: string): string {
+  if (key.length <= 10) return "••••••••";
+  return `${key.slice(0, 6)}••••${key.slice(-4)}`;
+}
+
+async function resolveGeminiApiKey(): Promise<{
+  apiKey: string | null;
+  source: "settings" | "env" | null;
+}> {
+  const settings = await readSettings();
+  const savedKey = typeof settings.geminiApiKey === "string" ? settings.geminiApiKey.trim() : "";
+  if (savedKey && savedKey !== "MY_GEMINI_API_KEY") {
+    return { apiKey: savedKey, source: "settings" };
+  }
+
+  const envKey = process.env.GEMINI_API_KEY?.trim() || "";
+  if (envKey && envKey !== "MY_GEMINI_API_KEY") {
+    return { apiKey: envKey, source: "env" };
+  }
+
+  return { apiKey: null, source: null };
 }
 
 function isValidSnapshotData(data: unknown): data is SnapshotRecord["data"] {
@@ -248,7 +302,7 @@ function sanitizeExtractedPayload(raw: Record<string, unknown>) {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   // Larger body parser scoped strictly to the image extraction route
   app.post(
@@ -256,11 +310,11 @@ async function startServer() {
     express.json({ limit: "14mb" }),
     async (req, res) => {
       try {
-        const apiKey = process.env.GEMINI_API_KEY?.trim();
-        if (!apiKey || apiKey === "MY_GEMINI_API_KEY") {
+        const { apiKey } = await resolveGeminiApiKey();
+        if (!apiKey) {
           return res.status(503).json({
             error:
-              "Gemini API key is not configured on the server. Add GEMINI_API_KEY in Settings > Secrets and try again.",
+              "Gemini API key is not configured. Open Settings in the top bar to add your Gemini API key and try again.",
           });
         }
 
@@ -440,7 +494,7 @@ Rules for accurate extraction:
         if (status === 401 || status === 403 || /API_KEY|permission|unauthenticated/i.test(message)) {
           return res.status(403).json({
             error:
-              "Gemini API rejected the configured key. Please verify GEMINI_API_KEY in Settings > Secrets.",
+              "Gemini API rejected the configured key. Please verify your Gemini API key in Settings.",
           });
         }
         if (status === 429 || /quota|rate/i.test(message)) {
@@ -457,6 +511,67 @@ Rules for accurate extraction:
   );
 
   app.use(express.json({ limit: "2mb" }));
+
+  // Read app settings (returns masked Gemini API key status)
+  app.get("/api/settings", async (_req, res) => {
+    try {
+      const { apiKey, source } = await resolveGeminiApiKey();
+      res.json({
+        hasGeminiApiKey: Boolean(apiKey),
+        maskedKey: apiKey ? maskApiKey(apiKey) : null,
+        source,
+      });
+    } catch {
+      res.status(500).json({ error: "Failed to load settings." });
+    }
+  });
+
+  // Save Gemini API key into local server settings
+  app.post("/api/settings", async (req, res) => {
+    try {
+      const rawKey = req.body?.geminiApiKey;
+      if (typeof rawKey !== "string") {
+        return res.status(400).json({ error: "Invalid API key format." });
+      }
+      const trimmed = rawKey.trim();
+      if (!trimmed || trimmed.length < 10 || /\s/.test(trimmed)) {
+        return res.status(400).json({
+          error: "Please enter a valid Gemini API key (no spaces, at least 10 characters).",
+        });
+      }
+
+      const current = await readSettings();
+      await writeSettings({ ...current, geminiApiKey: trimmed });
+
+      res.json({
+        ok: true,
+        hasGeminiApiKey: true,
+        maskedKey: maskApiKey(trimmed),
+        source: "settings",
+      });
+    } catch {
+      res.status(500).json({ error: "Failed to save Gemini API key." });
+    }
+  });
+
+  // Remove saved Gemini API key from local server settings
+  app.delete("/api/settings/gemini-key", async (_req, res) => {
+    try {
+      const current = await readSettings();
+      delete current.geminiApiKey;
+      await writeSettings(current);
+
+      const { apiKey, source } = await resolveGeminiApiKey();
+      res.json({
+        ok: true,
+        hasGeminiApiKey: Boolean(apiKey),
+        maskedKey: apiKey ? maskApiKey(apiKey) : null,
+        source,
+      });
+    } catch {
+      res.status(500).json({ error: "Failed to remove Gemini API key." });
+    }
+  });
 
   // List saved project snapshots (summary metadata)
   app.get("/api/snapshots", async (_req, res) => {
