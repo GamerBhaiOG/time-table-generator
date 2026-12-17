@@ -1,0 +1,1886 @@
+[
+  {
+    "id": "bfad1c0b-bd34-44bc-974b-1de1d1021994",
+    "name": "Sarvajanik College of Engineering & Technology, Surat Schedule",
+    "updatedAt": "2026-12-13T18:00:14.262Z",
+    "data": {
+      "institution": {
+        "id": "d7419f10-c7bb-4aad-aa66-57e17eb63ba2",
+        "name": "Sarvajanik College of Engineering & Technology, Surat",
+        "type": "College"
+      },
+      "classGroups": [
+        {
+          "id": "42824c22-d43e-47e4-a0ca-e8dab357e225",
+          "institutionId": "d7419f10-c7bb-4aad-aa66-57e17eb63ba2",
+          "name": "Sem VII - IV IT"
+        }
+      ],
+      "divisions": [
+        {
+          "id": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "classGroupId": "42824c22-d43e-47e4-a0ca-e8dab357e225",
+          "name": "D2"
+        }
+      ],
+      "subjects": [
+        {
+          "id": "aedbc5e6-7c3b-4285-a266-35cad7231f72",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Indian Constitution",
+          "shortName": "IC",
+          "subjectCode": "BTMD17701",
+          "classroom": "L-01 / L-02",
+          "frequencyPerWeek": 2,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Apurva Bhagvagar",
+          "teacherShortName": "AB",
+          "preferredPeriod": "Any",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "467a3dfa-9d19-4389-850a-b83cb3d9de9e",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Natural Language Processing",
+          "shortName": "NLP",
+          "subjectCode": "BTIT14706",
+          "classroom": "L-01 / L-02",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Bhumika Shah",
+          "teacherShortName": "BS",
+          "preferredPeriod": "Any",
+          "color": "#6366f1"
+        },
+        {
+          "id": "f697fa8b-7166-4a8d-9af4-6f405148036e",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Automata Theory & Compiler Design",
+          "shortName": "ATCD",
+          "subjectCode": "BTIT13701",
+          "classroom": "G-203 / L-02 / L-03",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Vivek Chapaneria",
+          "teacherShortName": "VC",
+          "preferredPeriod": "Any",
+          "color": "#22c55e"
+        },
+        {
+          "id": "6ea93cfe-5b4a-4548-9aa3-eb0e13ebfc0b",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Automata Theory & Compiler Design Lab",
+          "shortName": "ATCD Lab",
+          "subjectCode": "BTIT13701",
+          "classroom": "IT 1 / IT 3",
+          "frequencyPerWeek": 1,
+          "durationMinutes": 60,
+          "isLab": true,
+          "isSplitBatch": false,
+          "teacher": "Prof. Vivek Chapaneria, Prof. Ashish Kharvar",
+          "teacherShortName": "VC, AK",
+          "preferredPeriod": "Any",
+          "color": "#f59e0b"
+        },
+        {
+          "id": "a21e6329-ab76-4994-a60f-f3a563f1c568",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Distributed Systems",
+          "shortName": "DSYS",
+          "subjectCode": "BTIT13702",
+          "classroom": "L-03 / E-202",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Ashish Chaudhary",
+          "teacherShortName": "AC",
+          "preferredPeriod": "Any",
+          "color": "#ef4444"
+        },
+        {
+          "id": "b383eac9-c0f5-4f94-bbfa-0e70e19415ee",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Distributed Systems Lab",
+          "shortName": "DSYS Lab",
+          "subjectCode": "BTIT13702",
+          "classroom": "IT 5 / IT 2",
+          "frequencyPerWeek": 1,
+          "durationMinutes": 60,
+          "isLab": true,
+          "isSplitBatch": false,
+          "teacher": "Prof. Ashish Chaudhary, Prof. Tushar Gohil, Prof. Smit Thakor",
+          "teacherShortName": "AC, TG, ST",
+          "preferredPeriod": "Any",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "56cb5edc-2930-4588-9597-0a5e12033097",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Agile Development and UI/UX design",
+          "shortName": "AUX",
+          "subjectCode": "BTIT14701 / BTIT14703",
+          "classroom": "IT-6 / F-203 / L-03",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Ashish Kharvar",
+          "teacherShortName": "AK",
+          "preferredPeriod": "Any",
+          "color": "#8b5cf6",
+          "fixedStartTime": null
+        },
+        {
+          "id": "b155ec6f-7536-42a3-9041-5e7fdd42cd9a",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Project - I",
+          "shortName": "PROJECT-I",
+          "subjectCode": "BTIT16701",
+          "frequencyPerWeek": 4,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "color": "#d946ef"
+        },
+        {
+          "id": "04ac060d-b724-450a-bd29-aa6cb7f0de6b",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "IOE - III",
+          "shortName": "IOE - III",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "",
+          "preferredPeriod": "Any",
+          "color": "#84cc16",
+          "fixedStartTime": null,
+          "fixedSlots": [
+            {
+              "day": 3,
+              "time": "11:15"
+            },
+            {
+              "day": 3,
+              "time": "12:15"
+            },
+            {
+              "day": 5,
+              "time": "09:00"
+            }
+          ]
+        }
+      ],
+      "scheduleConfigs": {
+        "100fadcb-a2b7-4268-a696-8abe51ee79a6": {
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "workingDays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startTime": "09:00",
+          "endTime": "16:00",
+          "slotDurationMinutes": 60,
+          "breaks": [
+            {
+              "id": "4e4e5692-5201-4d1f-8c18-d5bac0b08548",
+              "name": "Recess",
+              "startTime": "11:00",
+              "durationMinutes": 15
+            },
+            {
+              "id": "42237e73-c284-4618-be66-a37c20e57784",
+              "name": "Recess",
+              "startTime": "13:15",
+              "durationMinutes": 45
+            }
+          ]
+        }
+      },
+      "timetables": {
+        "100fadcb-a2b7-4268-a696-8abe51ee79a6": [
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "6ea93cfe-5b4a-4548-9aa3-eb0e13ebfc0b"
+            ],
+            "isBreak": false,
+            "id": "f2446728-2da6-4638-9e28-11c6f92d216a",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "6ea93cfe-5b4a-4548-9aa3-eb0e13ebfc0b"
+            ],
+            "isBreak": false,
+            "id": "ccf4cc85-e4ed-4fdb-8bda-83fb24cfe3fe",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1,
+            "isLabSecondHalf": true
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "1c069413-d132-44c8-9dd0-eda8f831831d",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "f697fa8b-7166-4a8d-9af4-6f405148036e"
+            ],
+            "isBreak": false,
+            "id": "aa2c68dc-b3d8-4418-a762-685a82bbca48",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "56cb5edc-2930-4588-9597-0a5e12033097"
+            ],
+            "isBreak": false,
+            "id": "f940bd7f-bf30-4e27-a13e-f1db9fb6dce5",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "868669ba-f89f-434e-bcfb-981f6f8abb64",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "aedbc5e6-7c3b-4285-a266-35cad7231f72"
+            ],
+            "isBreak": false,
+            "id": "e1475a32-cc53-4554-8889-b50d83001e4b",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "b1d07f3d-38a1-48fa-b214-b3601bbb5703",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "b383eac9-c0f5-4f94-bbfa-0e70e19415ee"
+            ],
+            "isBreak": false,
+            "id": "0bdc8c21-adc9-459f-9867-4158a4f3cda5",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "b383eac9-c0f5-4f94-bbfa-0e70e19415ee"
+            ],
+            "isBreak": false,
+            "id": "afee0f7c-58dd-477e-9f2b-b587b1e6abec",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2,
+            "isLabSecondHalf": true
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "b27acda8-3c86-406b-b76c-84a733f0e17c",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "a21e6329-ab76-4994-a60f-f3a563f1c568"
+            ],
+            "isBreak": false,
+            "id": "8fbaefac-1291-418a-8676-401b767b420a",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "56cb5edc-2930-4588-9597-0a5e12033097"
+            ],
+            "isBreak": false,
+            "id": "2fa3e688-3acc-4667-a8a2-438ebda7d043",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "5bb00abb-373b-4d5d-b6e4-9008307950ad",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "cd7899f2-c229-40e4-898a-489a0a098deb",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "0febc33d-afeb-457b-800b-067c2a9e39df",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "467a3dfa-9d19-4389-850a-b83cb3d9de9e"
+            ],
+            "isBreak": false,
+            "id": "a0d35139-2bce-4585-b54c-9de38fbb9779",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "f697fa8b-7166-4a8d-9af4-6f405148036e"
+            ],
+            "isBreak": false,
+            "id": "4c2d4a4c-64ab-478e-9bc5-942dabe32dd2",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "d40c703f-8101-4ab6-a093-b7d4d16f4a3d",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "04ac060d-b724-450a-bd29-aa6cb7f0de6b"
+            ],
+            "isBreak": false,
+            "id": "ec7b265b-7e82-4cb8-bde3-f5d2304e041a",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "04ac060d-b724-450a-bd29-aa6cb7f0de6b"
+            ],
+            "isBreak": false,
+            "id": "35febce0-213b-4143-b9a1-021a1fbf7a81",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "8fabeaf3-6d5e-4f91-b43c-60922b2b6b46",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "9f4b377e-e390-46ea-9d51-f60ed2cc8b49",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "586323f4-6991-4291-8f31-073713c36634",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "467a3dfa-9d19-4389-850a-b83cb3d9de9e"
+            ],
+            "isBreak": false,
+            "id": "88812286-6c12-4669-9820-9c22af9524d9",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "f697fa8b-7166-4a8d-9af4-6f405148036e"
+            ],
+            "isBreak": false,
+            "id": "ab015d81-d97f-479b-a6ee-4014baf6ff76",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "7b50d049-2b08-45ed-8b9d-09025ad879b5",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "a21e6329-ab76-4994-a60f-f3a563f1c568"
+            ],
+            "isBreak": false,
+            "id": "c7125aa1-78ec-4cdf-90b8-5e7e5acd988b",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "56cb5edc-2930-4588-9597-0a5e12033097"
+            ],
+            "isBreak": false,
+            "id": "93074a57-45e4-499c-8228-7c78b44a8988",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "ff4d6d25-19fb-4e15-9db9-ba0a7bbf1adf",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "d46a4e5c-9675-4cb6-8527-9b439fc140de",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "726bb50c-818e-45a7-9d55-daa87e5ad5cb",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "04ac060d-b724-450a-bd29-aa6cb7f0de6b"
+            ],
+            "isBreak": false,
+            "id": "fbaadcab-2161-4ab2-8e73-f39cf0c45d9c",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "467a3dfa-9d19-4389-850a-b83cb3d9de9e"
+            ],
+            "isBreak": false,
+            "id": "18385934-7dba-4726-9474-542a28cc7584",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "625e85c1-69a0-44be-9bf5-994aa582ffd3",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "a21e6329-ab76-4994-a60f-f3a563f1c568"
+            ],
+            "isBreak": false,
+            "id": "4cb0ed92-c690-449e-b702-c1aae0e0f03e",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "aedbc5e6-7c3b-4285-a266-35cad7231f72"
+            ],
+            "isBreak": false,
+            "id": "3c3eb856-7070-4ebf-a091-88973f2f9359",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "028ba755-651d-4ad7-afb7-de6e652969cd",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "8bd07975-1cc9-4851-b966-3e9ffc6348ef",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "649d5b5a-08a5-4b2c-8fcd-df8641cdfe56",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          }
+        ]
+      },
+      "timetablePreset": "executive-slate"
+    }
+  },
+  {
+    "id": "fcfca74a-8fe9-4a01-a61f-6019ca299260",
+    "name": "Sarvajanik College of Engineering & Technology, Surat Schedule",
+    "updatedAt": "2026-12-13T18:02:44.273Z",
+    "data": {
+      "institution": {
+        "id": "d7419f10-c7bb-4aad-aa66-57e17eb63ba2",
+        "name": "Sarvajanik College of Engineering & Technology, Surat",
+        "type": "College"
+      },
+      "classGroups": [
+        {
+          "id": "42824c22-d43e-47e4-a0ca-e8dab357e225",
+          "institutionId": "d7419f10-c7bb-4aad-aa66-57e17eb63ba2",
+          "name": "Sem VII - IV IT"
+        }
+      ],
+      "divisions": [
+        {
+          "id": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "classGroupId": "42824c22-d43e-47e4-a0ca-e8dab357e225",
+          "name": "D2"
+        },
+        {
+          "id": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "classGroupId": "42824c22-d43e-47e4-a0ca-e8dab357e225",
+          "name": "D1"
+        }
+      ],
+      "subjects": [
+        {
+          "id": "aedbc5e6-7c3b-4285-a266-35cad7231f72",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Indian Constitution",
+          "shortName": "IC",
+          "subjectCode": "BTMD17701",
+          "classroom": "L-01 / L-02",
+          "frequencyPerWeek": 2,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Apurva Bhagvagar",
+          "teacherShortName": "AB",
+          "preferredPeriod": "Any",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "467a3dfa-9d19-4389-850a-b83cb3d9de9e",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Natural Language Processing",
+          "shortName": "NLP",
+          "subjectCode": "BTIT14706",
+          "classroom": "L-01 / L-02",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Bhumika Shah",
+          "teacherShortName": "BS",
+          "preferredPeriod": "Any",
+          "color": "#6366f1"
+        },
+        {
+          "id": "f697fa8b-7166-4a8d-9af4-6f405148036e",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Automata Theory & Compiler Design",
+          "shortName": "ATCD",
+          "subjectCode": "BTIT13701",
+          "classroom": "G-203 / L-02 / L-03",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Vivek Chapaneria",
+          "teacherShortName": "VC",
+          "preferredPeriod": "Any",
+          "color": "#22c55e"
+        },
+        {
+          "id": "6ea93cfe-5b4a-4548-9aa3-eb0e13ebfc0b",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Automata Theory & Compiler Design Lab",
+          "shortName": "ATCD Lab",
+          "subjectCode": "BTIT13701",
+          "classroom": "IT 1 / IT 3",
+          "frequencyPerWeek": 1,
+          "durationMinutes": 60,
+          "isLab": true,
+          "isSplitBatch": false,
+          "teacher": "Prof. Vivek Chapaneria, Prof. Ashish Kharvar",
+          "teacherShortName": "VC, AK",
+          "preferredPeriod": "Any",
+          "color": "#f59e0b"
+        },
+        {
+          "id": "a21e6329-ab76-4994-a60f-f3a563f1c568",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Distributed Systems",
+          "shortName": "DSYS",
+          "subjectCode": "BTIT13702",
+          "classroom": "L-03 / E-202",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Ashish Chaudhary",
+          "teacherShortName": "AC",
+          "preferredPeriod": "Any",
+          "color": "#ef4444"
+        },
+        {
+          "id": "b383eac9-c0f5-4f94-bbfa-0e70e19415ee",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Distributed Systems Lab",
+          "shortName": "DSYS Lab",
+          "subjectCode": "BTIT13702",
+          "classroom": "IT 5 / IT 2",
+          "frequencyPerWeek": 1,
+          "durationMinutes": 60,
+          "isLab": true,
+          "isSplitBatch": false,
+          "teacher": "Prof. Ashish Chaudhary, Prof. Tushar Gohil, Prof. Smit Thakor",
+          "teacherShortName": "AC, TG, ST",
+          "preferredPeriod": "Any",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "56cb5edc-2930-4588-9597-0a5e12033097",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Agile Development and UI/UX design",
+          "shortName": "AUX",
+          "subjectCode": "BTIT14701 / BTIT14703",
+          "classroom": "IT-6 / F-203 / L-03",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "Prof. Ashish Kharvar",
+          "teacherShortName": "AK",
+          "preferredPeriod": "Any",
+          "color": "#8b5cf6",
+          "fixedStartTime": null
+        },
+        {
+          "id": "b155ec6f-7536-42a3-9041-5e7fdd42cd9a",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "Project - I",
+          "shortName": "PROJECT-I",
+          "subjectCode": "BTIT16701",
+          "frequencyPerWeek": 4,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "color": "#d946ef"
+        },
+        {
+          "id": "04ac060d-b724-450a-bd29-aa6cb7f0de6b",
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "name": "IOE - III",
+          "shortName": "IOE - III",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "teacher": "",
+          "preferredPeriod": "Any",
+          "color": "#84cc16",
+          "fixedStartTime": null,
+          "fixedSlots": [
+            {
+              "day": 3,
+              "time": "11:15"
+            },
+            {
+              "day": 3,
+              "time": "12:15"
+            },
+            {
+              "day": 5,
+              "time": "09:00"
+            }
+          ]
+        },
+        {
+          "name": "Indian Constitution",
+          "shortName": "IC",
+          "subjectCode": "BTMD17701",
+          "classroom": "L-01 / L-02",
+          "frequencyPerWeek": 2,
+          "durationMinutes": 60,
+          "isLab": false,
+          "teacher": "Prof. Apurva Bhagvagar",
+          "teacherShortName": "AB",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "d1255ad4-2a75-414d-a984-d5e8f788da12",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#ef4444"
+        },
+        {
+          "name": "Natural Language Processing",
+          "shortName": "NLP",
+          "subjectCode": "BTIT14706",
+          "classroom": "L-01 / L-02",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "teacher": "Prof. Bhumika Shah",
+          "teacherShortName": "BS",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "1e74cf98-4d19-432a-a6aa-a776ba68e1ea",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#f97316"
+        },
+        {
+          "name": "Automata Theory & Compiler Design",
+          "shortName": "ATCD",
+          "subjectCode": "BTIT13701",
+          "classroom": "G-203 / L-02 / L-03",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "teacher": "Prof. Vivek Chapaneria",
+          "teacherShortName": "VC",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "63627b6d-e3bb-4cb2-bc82-89207fe5051e",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#f59e0b"
+        },
+        {
+          "name": "Automata Theory & Compiler Design Lab",
+          "shortName": "ATCD Lab",
+          "subjectCode": "BTIT13701",
+          "classroom": "IT 1 / IT 3",
+          "frequencyPerWeek": 1,
+          "durationMinutes": 60,
+          "isLab": true,
+          "teacher": "Prof. Vivek Chapaneria, Prof. Ashish Kharvar",
+          "teacherShortName": "VC, AK",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "ece49b0d-8285-452a-9785-c06ef8d38faa",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#84cc16"
+        },
+        {
+          "name": "Distributed Systems",
+          "shortName": "DSYS",
+          "subjectCode": "BTIT13702",
+          "classroom": "L-03 / E-202",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "teacher": "Prof. Ashish Chaudhary",
+          "teacherShortName": "AC",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "15d9da56-968b-4894-81f4-e7dcab5710c7",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#22c55e"
+        },
+        {
+          "name": "Distributed Systems Lab",
+          "shortName": "DSYS Lab",
+          "subjectCode": "BTIT13702",
+          "classroom": "IT 5 / IT 2",
+          "frequencyPerWeek": 1,
+          "durationMinutes": 60,
+          "isLab": true,
+          "teacher": "Prof. Ashish Chaudhary, Prof. Tushar Gohil, Prof. Smit Thakor",
+          "teacherShortName": "AC, TG, ST",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "9c60ba50-91b7-4b04-9d68-1a4cbb0d6f70",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#06b6d4"
+        },
+        {
+          "name": "Agile Development and UI/UX design",
+          "shortName": "AUX",
+          "subjectCode": "BTIT14701 / BTIT14703",
+          "classroom": "IT-6 / F-203 / L-03",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "teacher": "Prof. Ashish Kharvar",
+          "teacherShortName": "AK",
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "38d1d122-c06f-40c8-9aea-ec02c8f2af95",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#3b82f6"
+        },
+        {
+          "name": "Project - I",
+          "shortName": "PROJECT-I",
+          "subjectCode": "BTIT16701",
+          "frequencyPerWeek": 4,
+          "durationMinutes": 60,
+          "isLab": false,
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "c98ee2d6-2c5b-4382-a5cc-404398a4f951",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#6366f1"
+        },
+        {
+          "name": "IOE - III",
+          "shortName": "IOE - III",
+          "frequencyPerWeek": 3,
+          "durationMinutes": 60,
+          "isLab": false,
+          "teacher": "",
+          "fixedSlots": [
+            {
+              "day": 3,
+              "time": "11:15"
+            },
+            {
+              "day": 3,
+              "time": "12:15"
+            },
+            {
+              "day": 5,
+              "time": "09:00"
+            }
+          ],
+          "isSplitBatch": false,
+          "preferredPeriod": "Any",
+          "id": "1d16aed3-b8cb-4e0a-89ca-50ad335251ea",
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "color": "#8b5cf6"
+        }
+      ],
+      "scheduleConfigs": {
+        "100fadcb-a2b7-4268-a696-8abe51ee79a6": {
+          "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+          "workingDays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startTime": "09:00",
+          "endTime": "16:00",
+          "slotDurationMinutes": 60,
+          "breaks": [
+            {
+              "id": "4e4e5692-5201-4d1f-8c18-d5bac0b08548",
+              "name": "Recess",
+              "startTime": "11:00",
+              "durationMinutes": 15
+            },
+            {
+              "id": "42237e73-c284-4618-be66-a37c20e57784",
+              "name": "Recess",
+              "startTime": "13:15",
+              "durationMinutes": 45
+            }
+          ]
+        },
+        "98baaa75-43df-4040-a0d9-42b7ffd28f27": {
+          "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+          "workingDays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "startTime": "09:00",
+          "endTime": "16:00",
+          "slotDurationMinutes": 60,
+          "breaks": [
+            {
+              "id": "4e4e5692-5201-4d1f-8c18-d5bac0b08548",
+              "name": "Recess",
+              "startTime": "11:00",
+              "durationMinutes": 15
+            },
+            {
+              "id": "42237e73-c284-4618-be66-a37c20e57784",
+              "name": "Recess",
+              "startTime": "13:15",
+              "durationMinutes": 45
+            }
+          ]
+        }
+      },
+      "timetables": {
+        "100fadcb-a2b7-4268-a696-8abe51ee79a6": [
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "6ea93cfe-5b4a-4548-9aa3-eb0e13ebfc0b"
+            ],
+            "isBreak": false,
+            "id": "f2446728-2da6-4638-9e28-11c6f92d216a",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "6ea93cfe-5b4a-4548-9aa3-eb0e13ebfc0b"
+            ],
+            "isBreak": false,
+            "id": "ccf4cc85-e4ed-4fdb-8bda-83fb24cfe3fe",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1,
+            "isLabSecondHalf": true
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "1c069413-d132-44c8-9dd0-eda8f831831d",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "f697fa8b-7166-4a8d-9af4-6f405148036e"
+            ],
+            "isBreak": false,
+            "id": "aa2c68dc-b3d8-4418-a762-685a82bbca48",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "56cb5edc-2930-4588-9597-0a5e12033097"
+            ],
+            "isBreak": false,
+            "id": "f940bd7f-bf30-4e27-a13e-f1db9fb6dce5",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "868669ba-f89f-434e-bcfb-981f6f8abb64",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "aedbc5e6-7c3b-4285-a266-35cad7231f72"
+            ],
+            "isBreak": false,
+            "id": "e1475a32-cc53-4554-8889-b50d83001e4b",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "b1d07f3d-38a1-48fa-b214-b3601bbb5703",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "b383eac9-c0f5-4f94-bbfa-0e70e19415ee"
+            ],
+            "isBreak": false,
+            "id": "0bdc8c21-adc9-459f-9867-4158a4f3cda5",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "b383eac9-c0f5-4f94-bbfa-0e70e19415ee"
+            ],
+            "isBreak": false,
+            "id": "afee0f7c-58dd-477e-9f2b-b587b1e6abec",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2,
+            "isLabSecondHalf": true
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "b27acda8-3c86-406b-b76c-84a733f0e17c",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "a21e6329-ab76-4994-a60f-f3a563f1c568"
+            ],
+            "isBreak": false,
+            "id": "8fbaefac-1291-418a-8676-401b767b420a",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "56cb5edc-2930-4588-9597-0a5e12033097"
+            ],
+            "isBreak": false,
+            "id": "2fa3e688-3acc-4667-a8a2-438ebda7d043",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "5bb00abb-373b-4d5d-b6e4-9008307950ad",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "cd7899f2-c229-40e4-898a-489a0a098deb",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "0febc33d-afeb-457b-800b-067c2a9e39df",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "467a3dfa-9d19-4389-850a-b83cb3d9de9e"
+            ],
+            "isBreak": false,
+            "id": "a0d35139-2bce-4585-b54c-9de38fbb9779",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "f697fa8b-7166-4a8d-9af4-6f405148036e"
+            ],
+            "isBreak": false,
+            "id": "4c2d4a4c-64ab-478e-9bc5-942dabe32dd2",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "d40c703f-8101-4ab6-a093-b7d4d16f4a3d",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "04ac060d-b724-450a-bd29-aa6cb7f0de6b"
+            ],
+            "isBreak": false,
+            "id": "ec7b265b-7e82-4cb8-bde3-f5d2304e041a",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "04ac060d-b724-450a-bd29-aa6cb7f0de6b"
+            ],
+            "isBreak": false,
+            "id": "35febce0-213b-4143-b9a1-021a1fbf7a81",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "8fabeaf3-6d5e-4f91-b43c-60922b2b6b46",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "9f4b377e-e390-46ea-9d51-f60ed2cc8b49",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "586323f4-6991-4291-8f31-073713c36634",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "467a3dfa-9d19-4389-850a-b83cb3d9de9e"
+            ],
+            "isBreak": false,
+            "id": "88812286-6c12-4669-9820-9c22af9524d9",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "f697fa8b-7166-4a8d-9af4-6f405148036e"
+            ],
+            "isBreak": false,
+            "id": "ab015d81-d97f-479b-a6ee-4014baf6ff76",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "7b50d049-2b08-45ed-8b9d-09025ad879b5",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "a21e6329-ab76-4994-a60f-f3a563f1c568"
+            ],
+            "isBreak": false,
+            "id": "c7125aa1-78ec-4cdf-90b8-5e7e5acd988b",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "56cb5edc-2930-4588-9597-0a5e12033097"
+            ],
+            "isBreak": false,
+            "id": "93074a57-45e4-499c-8228-7c78b44a8988",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "ff4d6d25-19fb-4e15-9db9-ba0a7bbf1adf",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "d46a4e5c-9675-4cb6-8527-9b439fc140de",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "726bb50c-818e-45a7-9d55-daa87e5ad5cb",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "04ac060d-b724-450a-bd29-aa6cb7f0de6b"
+            ],
+            "isBreak": false,
+            "id": "fbaadcab-2161-4ab2-8e73-f39cf0c45d9c",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "467a3dfa-9d19-4389-850a-b83cb3d9de9e"
+            ],
+            "isBreak": false,
+            "id": "18385934-7dba-4726-9474-542a28cc7584",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "625e85c1-69a0-44be-9bf5-994aa582ffd3",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "a21e6329-ab76-4994-a60f-f3a563f1c568"
+            ],
+            "isBreak": false,
+            "id": "4cb0ed92-c690-449e-b702-c1aae0e0f03e",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "aedbc5e6-7c3b-4285-a266-35cad7231f72"
+            ],
+            "isBreak": false,
+            "id": "3c3eb856-7070-4ebf-a091-88973f2f9359",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "028ba755-651d-4ad7-afb7-de6e652969cd",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "b155ec6f-7536-42a3-9041-5e7fdd42cd9a"
+            ],
+            "isBreak": false,
+            "id": "8bd07975-1cc9-4851-b966-3e9ffc6348ef",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "649d5b5a-08a5-4b2c-8fcd-df8641cdfe56",
+            "divisionId": "100fadcb-a2b7-4268-a696-8abe51ee79a6",
+            "dayOfWeek": 5
+          }
+        ],
+        "98baaa75-43df-4040-a0d9-42b7ffd28f27": [
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "f9daf54c-642b-48c9-9ab4-1463d6ce5a8d",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "1e74cf98-4d19-432a-a6aa-a776ba68e1ea"
+            ],
+            "isBreak": false,
+            "id": "4e18482e-cc5f-4c90-b60b-886db8d1af54",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "5092a2ea-9fed-4234-aaa6-0c4ba2fe07ac",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "d1255ad4-2a75-414d-a984-d5e8f788da12"
+            ],
+            "isBreak": false,
+            "id": "fd0fc25b-ee50-41dd-8c38-a6d7d7f07f38",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "63627b6d-e3bb-4cb2-bc82-89207fe5051e"
+            ],
+            "isBreak": false,
+            "id": "f05edc1b-8eb5-47dd-a3b1-3d6cb701e15c",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "53e9e8cc-b9ab-40a1-b9f0-0d5bd26bc787",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "15d9da56-968b-4894-81f4-e7dcab5710c7"
+            ],
+            "isBreak": false,
+            "id": "0dd39627-43be-4268-a1e3-dc36dda3ac66",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [
+              "c98ee2d6-2c5b-4382-a5cc-404398a4f951"
+            ],
+            "isBreak": false,
+            "id": "9ce6f38f-6b1c-4cf4-a3f5-3b61c87efc5e",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 1
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "c98ee2d6-2c5b-4382-a5cc-404398a4f951"
+            ],
+            "isBreak": false,
+            "id": "02a21d9d-8c62-47a5-88ca-29868a6a02cf",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "63627b6d-e3bb-4cb2-bc82-89207fe5051e"
+            ],
+            "isBreak": false,
+            "id": "33e6142f-8368-4aa9-859f-b7ef353d320f",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "242625e4-6b28-41f1-8368-2e4a79927be1",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "38d1d122-c06f-40c8-9aea-ec02c8f2af95"
+            ],
+            "isBreak": false,
+            "id": "de80ce4d-d52b-4996-af01-739d51b2d06c",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "1e74cf98-4d19-432a-a6aa-a776ba68e1ea"
+            ],
+            "isBreak": false,
+            "id": "37287d71-f50e-43ff-8127-2de1ac857b9c",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "4e3fa3ae-2046-4afd-9d8a-759f51bf46db",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "ece49b0d-8285-452a-9785-c06ef8d38faa"
+            ],
+            "isBreak": false,
+            "id": "794e254e-0e7f-44db-b074-017f08b455d6",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [
+              "ece49b0d-8285-452a-9785-c06ef8d38faa"
+            ],
+            "isBreak": false,
+            "id": "b57f2a2e-66e0-4416-80e3-4c2909707bd2",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 2,
+            "isLabSecondHalf": true
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "15d9da56-968b-4894-81f4-e7dcab5710c7"
+            ],
+            "isBreak": false,
+            "id": "ce7440b8-c069-4ad3-be65-1f179b13dc66",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "1e74cf98-4d19-432a-a6aa-a776ba68e1ea"
+            ],
+            "isBreak": false,
+            "id": "c2250b29-7c1e-461f-9349-299299c317be",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "097e6dc4-bdc5-44e9-8835-52d3b5c4fd93",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "1d16aed3-b8cb-4e0a-89ca-50ad335251ea"
+            ],
+            "isBreak": false,
+            "id": "1e191e9a-b8b5-4143-a1ba-758e728cb2f3",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "1d16aed3-b8cb-4e0a-89ca-50ad335251ea"
+            ],
+            "isBreak": false,
+            "id": "14193a32-ec2f-402f-b54c-281ecaa4f8a8",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "f8c39bf5-684e-4ae9-b049-737f60e23ea3",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "38d1d122-c06f-40c8-9aea-ec02c8f2af95"
+            ],
+            "isBreak": false,
+            "id": "590a1ebd-3460-4f59-a658-964d27ccea25",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "29cddbe7-6a8d-4cc1-84a5-0351579eaf56",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 3
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "9c60ba50-91b7-4b04-9d68-1a4cbb0d6f70"
+            ],
+            "isBreak": false,
+            "id": "60add814-70cb-44fb-b5cc-b4293f43309d",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "9c60ba50-91b7-4b04-9d68-1a4cbb0d6f70"
+            ],
+            "isBreak": false,
+            "id": "d5c08931-756f-46a3-a4ec-d026a13e9848",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4,
+            "isLabSecondHalf": true
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "41945696-ff42-41cb-9b20-8ce32409d88e",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "38d1d122-c06f-40c8-9aea-ec02c8f2af95"
+            ],
+            "isBreak": false,
+            "id": "a895971a-7f53-4c0f-a485-ca108ed5ae88",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "c98ee2d6-2c5b-4382-a5cc-404398a4f951"
+            ],
+            "isBreak": false,
+            "id": "57edcc57-79d3-4974-95be-c940c0b80e76",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "9813aa05-2aba-453d-9b73-5e6b2a6725bc",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "9609f2b9-4c74-4c96-9621-5b917997a025",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "266968ba-7373-46fb-9fa6-7ccc067b7d7d",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 4
+          },
+          {
+            "startTime": "09:00",
+            "endTime": "10:00",
+            "subjectIds": [
+              "1d16aed3-b8cb-4e0a-89ca-50ad335251ea"
+            ],
+            "isBreak": false,
+            "id": "d0b0ff09-c7af-4429-aa2f-85c6337b74dc",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "10:00",
+            "endTime": "11:00",
+            "subjectIds": [
+              "15d9da56-968b-4894-81f4-e7dcab5710c7"
+            ],
+            "isBreak": false,
+            "id": "af82fd72-e79e-46b2-9648-7eff9f8a90ff",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "11:00",
+            "endTime": "11:15",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "f3f17e2f-134b-4298-ba3e-bff32af66292",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "11:15",
+            "endTime": "12:15",
+            "subjectIds": [
+              "63627b6d-e3bb-4cb2-bc82-89207fe5051e"
+            ],
+            "isBreak": false,
+            "id": "84d3893c-d15d-44fa-b27e-1fc24ddf3c0b",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "12:15",
+            "endTime": "13:15",
+            "subjectIds": [
+              "c98ee2d6-2c5b-4382-a5cc-404398a4f951"
+            ],
+            "isBreak": false,
+            "id": "fadb436f-f5f9-4d89-b0ea-3631ddb56098",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "13:15",
+            "endTime": "14:00",
+            "subjectIds": [],
+            "isBreak": true,
+            "breakName": "Recess",
+            "id": "06c0c329-64df-49f0-b2cb-541174d3e936",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "subjectIds": [
+              "d1255ad4-2a75-414d-a984-d5e8f788da12"
+            ],
+            "isBreak": false,
+            "id": "84685a37-f9f9-47df-897b-f4c974f9aaa8",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          },
+          {
+            "startTime": "15:00",
+            "endTime": "16:00",
+            "subjectIds": [],
+            "isBreak": false,
+            "id": "bc5f9780-6609-4b20-9d10-4ecce689a3cf",
+            "divisionId": "98baaa75-43df-4040-a0d9-42b7ffd28f27",
+            "dayOfWeek": 5
+          }
+        ]
+      },
+      "timetablePreset": "executive-slate"
+    }
+  }
+]
